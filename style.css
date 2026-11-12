@@ -1,0 +1,44 @@
+*{box-sizing:border-box}
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#20202b;background:#f5f5fb}
+body{margin:0;min-width:320px;min-height:100vh;background:linear-gradient(145deg,#e8f0ff 0%,#f8f1ff 52%,#fff0f3 100%)}
+.stage{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 16px 20px;overflow:hidden}
+.heading{text-align:center;margin-bottom:22px}
+.eyebrow{font-size:9px;font-weight:750;letter-spacing:.18em;color:#85849a}
+h1{font-size:clamp(25px,5vw,36px);line-height:1.1;margin:8px 0;color:#222231;letter-spacing:-.045em}
+.heading p{font-size:12px;color:#77768a;margin:0}
+.phone{position:relative;width:min(320px,88vw);height:260px;margin:0 auto;display:flex;align-items:flex-end;justify-content:center;isolation:isolate}
+.phone:before{content:"";position:absolute;z-index:-1;left:8%;right:8%;bottom:-10px;height:0;box-shadow:0 0 25px 9px rgba(255,0,80,.33),58px 10px 25px rgba(18,255,0,.33),-48px 8px 25px rgba(242,0,255,.33);border-radius:50%}
+.phone-content{position:absolute;inset:0 0 0;background:linear-gradient(145deg,#fff,#fafaff);border:1px solid #ffffff;border-radius:24px 24px 14px 14px;overflow:hidden;box-shadow:0 18px 45px #6f72a522}
+.content-top{height:48px;display:flex;align-items:center;padding:0 17px;gap:9px;border-bottom:1px solid #efedf5}
+.app-mark{width:22px;height:22px;display:grid;place-items:center;border-radius:7px;background:#111;color:white;font-size:11px;font-weight:800}
+.content-label{font-size:8px;font-weight:800;letter-spacing:.15em;color:#77768a}
+.avatar{margin-left:auto;width:23px;height:23px;border-radius:50%;display:grid;place-items:center;background:#f0d9ee;color:#704b80;font-size:7px;font-weight:800}
+.content-message{position:absolute;left:22px;top:90px;z-index:1}
+.message-kicker{font-size:8px;letter-spacing:.17em;color:#a28ba9;font-weight:800}
+.content-message h2{font-size:25px;letter-spacing:-.05em;margin:6px 0;color:#242331}
+.content-message p{font-size:10px;color:#898798;max-width:175px;line-height:1.5;margin:0}
+.content-decoration{position:absolute;right:16px;top:90px;width:100px;height:105px}
+.bubble{position:absolute;display:block;border-radius:50%;filter:blur(.2px)}
+.bubble-one{width:75px;height:75px;right:4px;top:0;background:linear-gradient(135deg,#fce2a2,#f6a2c8);opacity:.48}
+.bubble-two{width:45px;height:45px;left:2px;top:47px;background:linear-gradient(135deg,#a9c9ff,#a88bfa);opacity:.55}
+.bubble-three{width:21px;height:21px;right:0;bottom:0;background:#f6bd75;opacity:.75}
+.phone-bottom{position:absolute;z-index:5;left:0;right:0;bottom:0;height:66px;background:#050506;display:flex;align-items:center;justify-content:space-around;border-radius:0 0 14px 14px;box-shadow:0 -4px 14px #0002}
+.phone-bottom input{display:none}
+.nav-label{position:relative;z-index:3;width:33.333%;height:66px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:#777982;transition:transform .2s,color .2s}
+.nav-label svg{width:25px;height:25px;fill:currentColor;stroke:none;transition:filter .25s}
+.nav-label.instagram svg{fill:none;stroke:currentColor;stroke-width:1.8}
+.nav-label.instagram .insta-dot{fill:currentColor;stroke:none}
+.circle{position:absolute;z-index:1;top:-30px;left:0;width:60px;height:60px;background:#050506;border-radius:50%;border:5px solid #f5f0fb;transform:translateX(calc(50% - 30px));transition:transform .32s cubic-bezier(.14,-.08,.74,1.4);box-shadow:0 8px 20px #8080804a}
+.indicator{position:absolute;z-index:2;left:16.6667%;top:-42px;width:70px;height:70px;border-radius:50%;background:linear-gradient(0deg,#7fb0ff,rgba(183,255,154,.7)),linear-gradient(0deg,rgba(158,255,151,.75),rgba(180,255,255,0)),linear-gradient(0deg,#b4fffb,rgba(183,255,154,0));background-size:cover;background-position:0 10px;transform:translateX(-50%);transition:left .32s cubic-bezier(.14,-.08,.74,1.4);filter:blur(.1px)}
+#facebook:checked~.facebook,#twitter:checked~.twitter,#instagram:checked~.instagram{color:#fff;transform:translateY(-35px)}
+#facebook:checked~.facebook svg,#twitter:checked~.twitter svg,#instagram:checked~.instagram svg{filter:drop-shadow(0 2px 5px #fff5)}
+#facebook:checked~.circle,#facebook:checked~.indicator{transform:translateX(calc(50% - 30px))}
+#twitter:checked~.circle,#twitter:checked~.indicator{transform:translateX(calc(150% - 30px))}
+#instagram:checked~.circle,#instagram:checked~.indicator{transform:translateX(calc(250% - 30px))}
+.selected-status{display:flex;align-items:center;gap:8px;margin-top:27px;padding:8px 13px;border:1px solid #ffffff;border-radius:30px;background:#ffffff75;color:#767487;font-size:10px;box-shadow:0 5px 16px #8583a511}
+.status-dot{width:6px;height:6px;border-radius:50%;background:#8a78e8;box-shadow:0 0 0 3px #8a78e822}
+.selected-status b{color:#333145}
+footer{display:flex;align-items:center;gap:8px;margin-top:24px;color:#89869a;font-size:8px;letter-spacing:.13em;font-weight:700}
+footer i{font-style:normal;color:#c4a4d4}
+@media(max-width:420px){.stage{padding-top:20px}.heading{margin-bottom:18px}.phone{height:250px}.content-message{left:18px}.content-decoration{right:7px}.selected-status{margin-top:22px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}

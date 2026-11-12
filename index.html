@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f7fb">
+  <title>Mobile Social Navigation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage">
+    <header class="heading">
+      <span class="eyebrow">PURE HTML + CSS INTERACTION</span>
+      <h1>Mobile Navigation</h1>
+      <p>Tap an icon to move the floating active indicator.</p>
+    </header>
+
+    <section class="phone" aria-label="Mobile app navigation demo">
+      <div class="phone-content">
+        <div class="content-top">
+          <span class="app-mark">S</span>
+          <span class="content-label">SOCIAL SPACE</span>
+          <span class="avatar">JD</span>
+        </div>
+        <div class="content-message">
+          <span class="message-kicker">YOUR SPACE</span>
+          <h2>Stay connected.</h2>
+          <p>Choose a social app from the navigation below.</p>
+        </div>
+        <div class="content-decoration" aria-hidden="true">
+          <span class="bubble bubble-one"></span>
+          <span class="bubble bubble-two"></span>
+          <span class="bubble bubble-three"></span>
+        </div>
+      </div>
+
+      <nav class="phone-bottom" aria-label="Social navigation">
+        <input type="radio" name="social" id="facebook" checked>
+        <input type="radio" name="social" id="twitter">
+        <input type="radio" name="social" id="instagram">
+
+        <label for="facebook" class="nav-label facebook" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.5 1.6-1.5h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V21h3.4Z"/></svg>
+        </label>
+        <label for="twitter" class="nav-label twitter" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M22 5.9a8 8 0 0 1-2.4.7 4.1 4.1 0 0 0 1.8-2.3 8.2 8.2 0 0 1-2.6 1 4.1 4.1 0 0 0-7 3.7 11.7 11.7 0 0 1-8.5-4.3 4.1 4.1 0 0 0 1.3 5.5 4 4 0 0 1-1.9-.5v.1a4.1 4.1 0 0 0 3.3 4 4.2 4.2 0 0 1-1.9.1 4.1 4.1 0 0 0 3.8 2.9A8.3 8.3 0 0 1 2 18.5a11.7 11.7 0 0 0 18-9.9v-.5A8.4 8.4 0 0 0 22 5.9Z"/></svg>
+        </label>
+        <label for="instagram" class="nav-label instagram" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="insta-dot" cx="18" cy="6" r="1"/></svg>
+        </label>
+
+        <div class="circle" aria-hidden="true"></div>
+        <div class="indicator" aria-hidden="true"></div>
+      </nav>
+    </section>
+
+    <div class="selected-status" aria-live="polite">
+      <span class="status-dot"></span>
+      <span class="status-label">Selected: <b id="selectedName">Facebook</b></span>
+    </div>
+    <footer>
+      <span>HTML</span><i>•</i><span>CSS</span><i>•</i><span>NO JAVASCRIPT REQUIRED</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
